@@ -13,7 +13,8 @@ Speech can be inaccessible or unreliable for many people. Saathi provides a touc
 ## Features
 
 - AAC categories and symbol tiles for needs, feelings, people, places, actions, health, food and social communication.
-- Sentence builder with per-word removal, undo, clear, Speak/Stop, and phrase saving.
+- Sentence builder with direct text editing, per-word removal, keyboard-operable word reordering, clear, Speak/Stop, and phrase saving.
+- Dedicated emergency phrase board for urgent needs in English, Hindi, and Kannada. It places a selected message in the builder; it does not make calls or contact emergency services.
 - Browser speech synthesis with `en-IN`, `hi-IN`, and `kn-IN` locale selection, voice matching, and a supported-voice fallback.
 - Deterministic next-word recommendations for “I want”, “I need”, and “I am”, plus frequently used catalog words and saved-phrase recommendations.
 - English, Hindi, and Kannada interface and AAC labels, with translated starter phrases.

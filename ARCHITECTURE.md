@@ -19,6 +19,8 @@ flowchart TB
 
 `src/ui/App.jsx` retains the existing communication board, phrase library, preferences, localStorage fallback, and responsive presentation. `src/data/content.js` is the browser's immediate offline catalog. API access lives in `src/data/api.js`. The app loads the backend catalog and user state in parallel; if an API request fails, the locally bundled board remains available. Local-only phrase changes are merged with server phrases when connectivity returns.
 
+The sentence builder supports visual card selection, direct text editing, per-word removal, and keyboard-operable earlier/later reordering. Emergency communication is a separate local board with translated urgent-need phrases; choosing one sends it to the normal builder for explicit speech confirmation. It intentionally has no phone or emergency-service action.
+
 ## API and storage
 
 `backend/app.py` implements JSON REST endpoints and per-request SQLite connections. The API listens on loopback by default. Development uses Vite's same-origin `/api` proxy. Production should route `/api` through an HTTPS reverse proxy to Waitress (`backend/serve.py`). CORS is an explicit allowlist for deployments where the API is accessed directly cross-origin.
